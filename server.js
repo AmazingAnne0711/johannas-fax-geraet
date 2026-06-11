@@ -13,7 +13,7 @@ app.post('/send', (req, res) => {
   if (password !== PASSWORD) {
     return res.status(401).json({ error: 'Falsches Passwort' });
   }
-  messages.push({ message, sender, timestamp: Date.now() });
+  messages.push({ message, sender, ascii, timestamp: Date.now() });
   res.json({ success: true });
 });
 
