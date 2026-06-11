@@ -9,7 +9,7 @@ const PASSWORD = 'johanna123';
 let messages = [];
 
 app.post('/send', (req, res) => {
-  const { message, sender, password } = req.body;
+  const { message, sender, password, ascii } = req.body;
   if (password !== PASSWORD) {
     return res.status(401).json({ error: 'Falsches Passwort' });
   }
